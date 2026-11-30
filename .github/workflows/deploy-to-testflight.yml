@@ -50,6 +50,9 @@ jobs:
           APPLE_ISSUER_ID: "${{ secrets.APPLE_ISSUER_ID }}"
           APPLE_KEY_CONTENT: "${{ secrets.APPLE_KEY_CONTENT }}"
           FASTLANE_CERTIFICATES_REPO_URL: "${{ secrets.FASTLANE_CERTIFICATES_REPO_URL }}"
+          # match commits to the certificates repository when it renews the certificate or a profile, and the runner may have no git identity.
+          MATCH_GIT_FULL_NAME: github-actions
+          MATCH_GIT_USER_EMAIL: github-actions@github.com
           APP_NAME: "${{ secrets.APP_NAME }}"
           DEVELOPMENT_TEAM: "${{ secrets.DEVELOPMENT_TEAM }}"
           VITE_NEW_PAGE_URL: "${{ secrets.VITE_NEW_PAGE_URL }}"
